@@ -13,6 +13,11 @@
       "sha256": "72d6df5ac89d8a94edbce41fd177d729553a948cdee0f1e9db0d5d0c695d752c"
     },
     {
+      "path": ".github/research/derek-chragyan-professional-biography.md",
+      "bytes": 35204,
+      "sha256": "c526c2c61a0f9c9c06c2a00029bf93091b4242025051fad0011af849766a5e70"
+    },
+    {
       "path": ".github/workflows/pages.yml",
       "bytes": 1552,
       "sha256": "85635a8af7daa3be2acbe93242f265ee7a2355efff7f1cb1c2ff79475f3bf4ee"
