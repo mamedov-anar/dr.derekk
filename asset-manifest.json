@@ -54,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9314,
-      "sha256": "382afe87fc8a45510d82b86979e98ce2e5fca19f6140b18b00247d1a0c34568f"
+      "bytes": 9453,
+      "sha256": "607001cb49854144a4639fcd65ef9934dfdfd4342cec52dc889bc9422bbeaa49"
     },
     {
       "path": "about/index.html",
@@ -1024,13 +1024,13 @@
     },
     {
       "path": "assets/dr.derekk/images/JswTjukBm0GEEmbddTNi9yk2kM__q232da8bb8f2c.svg",
-      "bytes": 3995,
-      "sha256": "360984f9efd12edeb6afe58718568dec4be30ed3a758defa536ceb616a43ea52"
+      "bytes": 3048,
+      "sha256": "5bcc261c6b8d4fe40e783a9e8ea1722f57295255a499668fc4ba8c1f3725438f"
     },
     {
       "path": "assets/dr.derekk/images/JswTjukBm0GEEmbddTNi9yk2kM__q2cc2eda10c3b.svg",
-      "bytes": 3995,
-      "sha256": "360984f9efd12edeb6afe58718568dec4be30ed3a758defa536ceb616a43ea52"
+      "bytes": 3048,
+      "sha256": "5bcc261c6b8d4fe40e783a9e8ea1722f57295255a499668fc4ba8c1f3725438f"
     },
     {
       "path": "assets/dr.derekk/images/K9IuqYRyUxhRrmmNLRgTm0QmELs__q1f654dc50c72.png",
