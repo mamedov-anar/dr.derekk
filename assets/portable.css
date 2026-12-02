@@ -58,3 +58,9 @@ textarea::placeholder {
 section.framer-hFNGM {
   scroll-margin-top: 96px;
 }
+
+/* Match the wordmark aspect ratio at the navigation height. */
+nav a[data-framer-name="Logo"] {
+  width: calc(20px * 180 / 31) !important;
+  height: 20px !important;
+}

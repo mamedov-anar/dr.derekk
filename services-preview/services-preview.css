@@ -37,8 +37,8 @@ p { text-wrap: pretty; }
 .skip-link { position: fixed; top: 12px; left: 12px; z-index: 20; padding: 12px 18px; background: var(--accent); color: var(--ground); transform: translateY(-160%); }
 .skip-link:focus { transform: translateY(0); }
 .site-header { width: min(calc(100% - var(--gutter) * 2), var(--page-width)); margin: auto; min-height: 90px; display: grid; grid-template-columns: 1fr auto 1fr; gap: 32px; align-items: center; }
-.brand { width: 124px; display: block; }
-.brand img { width: 124px; height: 31px; object-fit: contain; }
+.brand { width: calc(20px * 180 / 31); display: block; }
+.brand img { width: 100%; height: auto; object-fit: contain; }
 .header-nav { display: flex; gap: 30px; font-size: 16px; }
 .header-nav a { text-decoration: none; padding-block: 12px; }
 .header-nav a:hover { text-decoration: underline; }

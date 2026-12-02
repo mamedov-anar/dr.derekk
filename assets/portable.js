@@ -10,7 +10,7 @@
     if (!assetsByPath.has(pathname) || !path.includes('__q')) assetsByPath.set(pathname, path);
   }
   globalThis.__drDerekkSiteRoot = siteRoot.href;
-  const wordmarkVersion = '5bcc261c6b8d';
+  const wordmarkVersion = '2e2e21755162';
   const iconAndPreviewVersion = 'brand-ss3-650-20261103';
   const brandAssetVersions = new Map([
     ["assets/brand/favicon.svg", iconAndPreviewVersion],
