@@ -1263,6 +1263,16 @@
       "sha256": "c857b5edcccee5841128622ed564cd3e8f7fccc8166db0e239258816c83b2183"
     },
     {
+      "path": "assets/dr.derekk/images/dr-derek-approach-method-1024.jpg",
+      "bytes": 181856,
+      "sha256": "dc29f9e476de967f0a3d3f1a849a243124c4ace5f3ffe6f1259406c6fe759238"
+    },
+    {
+      "path": "assets/dr.derekk/images/dr-derek-approach-method-512.jpg",
+      "bytes": 61357,
+      "sha256": "07f9aa658f06e1bce6a28a2d1e99a31f886680d24811d4a41ac979af36c4559a"
+    },
+    {
       "path": "assets/dr.derekk/images/dr-derek-hero-portrait-512.jpg",
       "bytes": 49801,
       "sha256": "b3e4efa7ef5f80fa8ce0f828b8e10ed9e2baf3515481adc75f6d1b45b56e6864"
@@ -1689,8 +1699,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/-GVIQfTkNUW1Fk1x1onHomVbWpfcJQ8-Nw6joNjGDIc.C7YVs2bC.js",
-      "bytes": 127383,
-      "sha256": "f23e9142687089fbcff09dd806ef83995735c3d7a4830eae80914e6655bef0d2"
+      "bytes": 127840,
+      "sha256": "d318ff406f035f71c3e80fda8b23b898be4284e774d6dc80b3b7d4cd7f3e78d6"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
@@ -1870,7 +1880,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "c6f1c25b233eccdf9872aa3d203901c9312aa7e3be75bbba69687262d1e0412a"
+      "sha256": "f09f10ed97834d43cc494b0ecaf7b520e754e2175b5f56a44e4cf83c1e01dc56"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
@@ -2024,8 +2034,8 @@
     },
     {
       "path": "assets/home-hero.css",
-      "bytes": 1044,
-      "sha256": "013b543ec823bfcfe016676e36cf9de1f16713e6e6acb192b08cd7ec21d0eebd"
+      "bytes": 1260,
+      "sha256": "cb314b6be98b3e92a69345e0be9e4dd6aa4515f3d616b29a79cc94f19490bda5"
     },
     {
       "path": "assets/home-service-badges.js",
@@ -2149,8 +2159,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 381017,
-      "sha256": "89bec6b5bd952aac101b6814b64e305546d00edd19112ffddf25e538ef845232"
+      "bytes": 380942,
+      "sha256": "2d6513da64cbc5b7849321c103d5df0af7f9266ecc0aa090645ee9905397c835"
     },
     {
       "path": "legal/privacy-policy/index.html",

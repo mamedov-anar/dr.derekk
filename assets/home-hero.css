@@ -42,3 +42,10 @@
   /* The site applies paragraph spacing after the icon. */
   margin: 0 !important;
 }
+
+@media (min-width: 520px) and (max-width: 1199.98px) {
+  section[data-framer-name="Why us"] img[src*="/dr-derek-approach-method-"] {
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+}
