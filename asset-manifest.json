@@ -1263,6 +1263,16 @@
       "sha256": "c857b5edcccee5841128622ed564cd3e8f7fccc8166db0e239258816c83b2183"
     },
     {
+      "path": "assets/dr.derekk/images/dr-derek-hero-portrait-512.jpg",
+      "bytes": 49801,
+      "sha256": "b3e4efa7ef5f80fa8ce0f828b8e10ed9e2baf3515481adc75f6d1b45b56e6864"
+    },
+    {
+      "path": "assets/dr.derekk/images/dr-derek-hero-portrait-961.jpg",
+      "bytes": 182316,
+      "sha256": "69b8f139ec4972791d556cf9570b464727543770e7d0390b3e250eebad979d9e"
+    },
+    {
       "path": "assets/dr.derekk/images/e7mESUogApLARF03aeUOiVWvA__q1f654dc50c72.png",
       "bytes": 255083,
       "sha256": "668aeb1bbd6504ee8b60b6f3090028e56e20d22806f03cc61c132eff8dce024c"
@@ -1649,8 +1659,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/-GVIQfTkNUW1Fk1x1onHomVbWpfcJQ8-Nw6joNjGDIc.C7YVs2bC.js",
-      "bytes": 127503,
-      "sha256": "a2df54fa386f5fb6bff462a06159e6398db934ff5a016ccf8d3bbc97a938168a"
+      "bytes": 127356,
+      "sha256": "4618a955a94affdff08146896683d9a17f6e76120f5ceb9beec187dadec05662"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
@@ -1829,8 +1839,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
-      "bytes": 57840,
-      "sha256": "1f8e6c6c3a6bcba501e26da20984f82160b12183b60b1575fb5e52fb2a26e607"
+      "bytes": 57824,
+      "sha256": "e9c50e4ae599d41026077d022c5bba2bee51ba4589e5548e594b90ca856f27b6"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
@@ -2109,8 +2119,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 381123,
-      "sha256": "065dacdaec62cd457db320e8db0405ffb388b6208327e7abfda983dd578ffdc0"
+      "bytes": 381060,
+      "sha256": "a405271a2e5d6d037769f64bd7acbd7aa0b8d88b11f33ce0248bcfa45454ffe3"
     },
     {
       "path": "legal/privacy-policy/index.html",
