@@ -1700,7 +1700,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/-GVIQfTkNUW1Fk1x1onHomVbWpfcJQ8-Nw6joNjGDIc.C7YVs2bC.js",
       "bytes": 127840,
-      "sha256": "d318ff406f035f71c3e80fda8b23b898be4284e774d6dc80b3b7d4cd7f3e78d6"
+      "sha256": "61a2cc024ebda7dd577356ecc77620a31b35971dc3f365287b7a719a09187824"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
@@ -1880,7 +1880,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "f09f10ed97834d43cc494b0ecaf7b520e754e2175b5f56a44e4cf83c1e01dc56"
+      "sha256": "a642d9ef1b67fdc48d49e145eac3d7d38138381e6a89edea150ec0b97aeb780b"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
@@ -2034,8 +2034,8 @@
     },
     {
       "path": "assets/home-hero.css",
-      "bytes": 1260,
-      "sha256": "cb314b6be98b3e92a69345e0be9e4dd6aa4515f3d616b29a79cc94f19490bda5"
+      "bytes": 1342,
+      "sha256": "660e5c1ef3d4e069f1cb6150ca7d7a885a7f3bc8e75bdd3666069ee27e3d0e6f"
     },
     {
       "path": "assets/home-service-badges.js",
@@ -2159,8 +2159,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 380942,
-      "sha256": "2d6513da64cbc5b7849321c103d5df0af7f9266ecc0aa090645ee9905397c835"
+      "bytes": 380945,
+      "sha256": "dfd85a18c843f371426f921a33794887f2bd7ce2ee34a4bce1f79450b37e8916"
     },
     {
       "path": "legal/privacy-policy/index.html",
