@@ -59,8 +59,8 @@
     },
     {
       "path": "about/index.html",
-      "bytes": 211271,
-      "sha256": "31049141657717e1f5b3bb70f1dd208eebde5e1bc008932c99e2aa1ec9c686a6"
+      "bytes": 211254,
+      "sha256": "d8d3bdb974c290fd962edbea714a63c80b24915c3e794ec48193c1a89ece72da"
     },
     {
       "path": "assets/brand/apple-touch-icon.png",
@@ -1263,6 +1263,16 @@
       "sha256": "c857b5edcccee5841128622ed564cd3e8f7fccc8166db0e239258816c83b2183"
     },
     {
+      "path": "assets/dr.derekk/images/dr-derek-about-portrait-1170.jpg",
+      "bytes": 382577,
+      "sha256": "a75f3f781338fa01e749fc6cebec69085548ffe5aed0698f1e505cea1c023214"
+    },
+    {
+      "path": "assets/dr.derekk/images/dr-derek-about-portrait-512.jpg",
+      "bytes": 94910,
+      "sha256": "dd4308426a51640f40acadcaeffeea2f737565c89a30c87b694ed755143695db"
+    },
+    {
       "path": "assets/dr.derekk/images/dr-derek-approach-consultation-512.jpg",
       "bytes": 59409,
       "sha256": "bf9b0238d3c9e136015ad06f412239faa8113a08aad90f6ba7c9534e10a6e917"
@@ -1724,8 +1734,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
-      "bytes": 83922,
-      "sha256": "5043ff1597c4ab0747671091876fdcc34ffb2a912c3be41d137d5f2180169f60"
+      "bytes": 83846,
+      "sha256": "89fb07083c5f645e368ca2d0411ece22e16c00910c13ae20df2fa12ea3db1566"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/A3iOgAeJr.B4HsJ-mh.js",
@@ -1900,7 +1910,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "80908bb45f494955041c328752b7930da75607396c53ad3ecd47ba1047e76c8a"
+      "sha256": "2c8b1f402b81b08eee2891b08201e98cc5516c3a1596c5c8bd0ee2314ccc81a8"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
@@ -2154,8 +2164,8 @@
     },
     {
       "path": "assets/styles/fc99ae6f26dd89c5.css",
-      "bytes": 149025,
-      "sha256": "fc99ae6f26dd89c5498486c654c11db1d410a6d00afa85b336fc3b55a76794dc"
+      "bytes": 149043,
+      "sha256": "9440fb43bc15372f02b740aaa7ea4f5da5bbb1d2d5db67a8d57c632372c3aab4"
     },
     {
       "path": "assets/treatment-benefits.js",
