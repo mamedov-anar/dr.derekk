@@ -2034,8 +2034,8 @@
     },
     {
       "path": "assets/home-hero.css",
-      "bytes": 1260,
-      "sha256": "cb314b6be98b3e92a69345e0be9e4dd6aa4515f3d616b29a79cc94f19490bda5"
+      "bytes": 1342,
+      "sha256": "660e5c1ef3d4e069f1cb6150ca7d7a885a7f3bc8e75bdd3666069ee27e3d0e6f"
     },
     {
       "path": "assets/home-service-badges.js",
@@ -2160,7 +2160,7 @@
     {
       "path": "index.html",
       "bytes": 380945,
-      "sha256": "dc02528dde01dac494b83d9094019da999c19065699669e2a29ded047f856b37"
+      "sha256": "dfd85a18c843f371426f921a33794887f2bd7ce2ee34a4bce1f79450b37e8916"
     },
     {
       "path": "legal/privacy-policy/index.html",

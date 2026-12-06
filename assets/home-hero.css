@@ -47,5 +47,6 @@
   section[data-framer-name="Why us"] img[src*="/dr-derek-approach-method-"] {
     object-fit: contain !important;
     object-position: center !important;
+    background-color: var(--token-82299fab-18de-4064-a874-c681c75093a3, #f9f0ec);
   }
 }
