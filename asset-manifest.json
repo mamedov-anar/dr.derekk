@@ -1283,6 +1283,16 @@
       "sha256": "07f9aa658f06e1bce6a28a2d1e99a31f886680d24811d4a41ac979af36c4559a"
     },
     {
+      "path": "assets/dr.derekk/images/dr-derek-doctor-approach-512.jpg",
+      "bytes": 52534,
+      "sha256": "b83f32c9486d56638a2a7917acf373292ded895bbb95673a9de1861a7af8a154"
+    },
+    {
+      "path": "assets/dr.derekk/images/dr-derek-doctor-approach-800.jpg",
+      "bytes": 87155,
+      "sha256": "93743734910c84505be179b296f9d9b8525f71fb560839e78d69846ae14b65c3"
+    },
+    {
       "path": "assets/dr.derekk/images/dr-derek-hero-portrait-512.jpg",
       "bytes": 49801,
       "sha256": "b3e4efa7ef5f80fa8ce0f828b8e10ed9e2baf3515481adc75f6d1b45b56e6864"
@@ -1709,8 +1719,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/-GVIQfTkNUW1Fk1x1onHomVbWpfcJQ8-Nw6joNjGDIc.C7YVs2bC.js",
-      "bytes": 128282,
-      "sha256": "a50efa32425baf471ca0d1c0812793296b462aad09d593fa4248a534643a963f"
+      "bytes": 128761,
+      "sha256": "afc26d8dc25bc6c0493a6ce2ae5dcead37510009bec61ca05db132743190dc21"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
@@ -1890,7 +1900,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "706a2e917c77db2f8202477bd2573e7d2d6d6dd8b573b5e41b2fe3c363f39db2"
+      "sha256": "80908bb45f494955041c328752b7930da75607396c53ad3ecd47ba1047e76c8a"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
@@ -2044,8 +2054,8 @@
     },
     {
       "path": "assets/home-hero.css",
-      "bytes": 1425,
-      "sha256": "33badecdaa12c412115704620586a9afcdeb6d866a2ad7f72e258ec9783c2b7d"
+      "bytes": 1605,
+      "sha256": "f3611a2432153ff72e8d6414a62a1c46417d7573316e4bf5b2ba2e15fb37362a"
     },
     {
       "path": "assets/home-service-badges.js",
@@ -2169,8 +2179,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 380807,
-      "sha256": "1a7b41c54b41683a5ea58d166f75dfe1a955e80b87968a163a5e3fa45fc9a453"
+      "bytes": 380705,
+      "sha256": "6ad98026f32ee76fe442e27548c3ab10428e5b641045e1f8689382a936075df9"
     },
     {
       "path": "legal/privacy-policy/index.html",
