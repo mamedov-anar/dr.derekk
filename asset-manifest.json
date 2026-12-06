@@ -59,8 +59,8 @@
     },
     {
       "path": "about/index.html",
-      "bytes": 211254,
-      "sha256": "d8d3bdb974c290fd962edbea714a63c80b24915c3e794ec48193c1a89ece72da"
+      "bytes": 211044,
+      "sha256": "029b6f301e166e1536269a75172ee1813bacedf2344759748a890b5258f1b587"
     },
     {
       "path": "assets/brand/apple-touch-icon.png",
@@ -1734,8 +1734,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
-      "bytes": 83846,
-      "sha256": "89fb07083c5f645e368ca2d0411ece22e16c00910c13ae20df2fa12ea3db1566"
+      "bytes": 84745,
+      "sha256": "60bf9f332bf91f3b330f51d4fdccb566dcffc236b69bf848c2509ac57c5c9e86"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/A3iOgAeJr.B4HsJ-mh.js",
@@ -1910,7 +1910,7 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "2c8b1f402b81b08eee2891b08201e98cc5516c3a1596c5c8bd0ee2314ccc81a8"
+      "sha256": "5c91feea544525a1db52ed9b746c55c74af1609feff4f5599faae4b568bfe652"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
