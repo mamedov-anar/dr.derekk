@@ -60,7 +60,7 @@
     {
       "path": "about/index.html",
       "bytes": 211044,
-      "sha256": "029b6f301e166e1536269a75172ee1813bacedf2344759748a890b5258f1b587"
+      "sha256": "3e3aff4614026e5d6fa0d5a1369bcf72c3db036d1e6f7d6d04527dcf89cabb3b"
     },
     {
       "path": "assets/brand/apple-touch-icon.png",
@@ -2064,8 +2064,8 @@
     },
     {
       "path": "assets/home-hero.css",
-      "bytes": 1605,
-      "sha256": "f3611a2432153ff72e8d6414a62a1c46417d7573316e4bf5b2ba2e15fb37362a"
+      "bytes": 1224,
+      "sha256": "6c8c1b42a4561804a6871a61db874c9c57b5d55aac8617f7c6b6a62b322b2213"
     },
     {
       "path": "assets/home-service-badges.js",
@@ -2084,8 +2084,8 @@
     },
     {
       "path": "assets/portable.css",
-      "bytes": 1577,
-      "sha256": "7a540ca794669b5cd51e63c90c02ede6e423990012af5f93bf76db109f89c8f3"
+      "bytes": 1958,
+      "sha256": "132f2b23c6c09877f645ea5b4bfa442f3941d060d772bc5d51691cf12eac7a8c"
     },
     {
       "path": "assets/portable.js",
@@ -2190,7 +2190,7 @@
     {
       "path": "index.html",
       "bytes": 380705,
-      "sha256": "6ad98026f32ee76fe442e27548c3ab10428e5b641045e1f8689382a936075df9"
+      "sha256": "f56aedfbb57e414eed7aae35e179d7d85225316de641e49a6d54b47b60d43b9f"
     },
     {
       "path": "legal/privacy-policy/index.html",

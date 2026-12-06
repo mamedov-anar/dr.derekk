@@ -43,15 +43,6 @@
   margin: 0 !important;
 }
 
-@media (min-width: 520px) and (max-width: 1199.98px) {
-  section[data-framer-name="Why us"] img[src*="/dr-derek-approach-method-"],
-  section[data-framer-name="Why us"] img[src*="/dr-derek-approach-consultation-"] {
-    object-fit: contain !important;
-    object-position: center !important;
-    background-color: var(--token-82299fab-18de-4064-a874-c681c75093a3, #f9f0ec);
-  }
-}
-
 @media (min-width: 520px) and (max-width: 809.98px) {
   img[src*="/dr-derek-doctor-approach-"] {
     object-fit: contain !important;
