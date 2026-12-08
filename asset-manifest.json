@@ -1729,8 +1729,8 @@
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/-GVIQfTkNUW1Fk1x1onHomVbWpfcJQ8-Nw6joNjGDIc.C7YVs2bC.js",
-      "bytes": 128761,
-      "sha256": "afc26d8dc25bc6c0493a6ce2ae5dcead37510009bec61ca05db132743190dc21"
+      "bytes": 112556,
+      "sha256": "81abd08177d3f3880b282bf3863fd4279b34c405f20b69048a30cb08e480287d"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/4YFaaXWHZUUsh4fcXVoLm-WJSCoDNy2iDyhqku4igXo.JiJpcIFj.js",
@@ -1910,17 +1910,17 @@
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/script_main.LLxlMnGa.js",
       "bytes": 57824,
-      "sha256": "5c91feea544525a1db52ed9b746c55c74af1609feff4f5599faae4b568bfe652"
+      "sha256": "b10d494f5a08f294dc83ba6fc5f2b664c1b4f1a472c744563d04200a125fae25"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-S7AoYXM5NxWV.json",
-      "bytes": 244213,
-      "sha256": "99de521576b1e7d1e8824b5f27b85807c1f5e3f2752d7143e5884484b707a4e5"
+      "bytes": 243707,
+      "sha256": "025d1da1912ce66126c263d29b2e88d39cc839ba0727045040d7baf5074f3086"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/searchIndex-fpXSjSAOxCdr.json",
-      "bytes": 244179,
-      "sha256": "85d82fc3fb8b2e25056826bc53795769a59a9d3ef776a2a142c1d6d258af5b34"
+      "bytes": 243673,
+      "sha256": "0a2e6f77f2d67423786c01d0b46bc5a464e9d80e43f8f019909abc61f978f1b4"
     },
     {
       "path": "assets/dr.derekk/sites/3jpERwBiajgcDoozk56hpo/shared-lib.BrY62Mbm.js",
@@ -2189,8 +2189,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 380705,
-      "sha256": "f56aedfbb57e414eed7aae35e179d7d85225316de641e49a6d54b47b60d43b9f"
+      "bytes": 364324,
+      "sha256": "72135213b67a1723cd8d1880b4b944ce91c760fb1cd6ea92b20432e0be98d7c2"
     },
     {
       "path": "legal/privacy-policy/index.html",
