@@ -17,6 +17,18 @@ SITE_URL = "https://mamedov-anar.github.io/dr.derekk/"
 TREATMENTS_URL = SITE_URL + "treatments/"
 CARD_PATH = re.compile(r"treatments/[^/]+/index\.html")
 METRIKA_ID = "114682237"
+GOOGLE_TAG_ID = "GTM-TRZBFSW4"
+GOOGLE_TAG_URL = f"https://www.googletagmanager.com/gtm.js?id={GOOGLE_TAG_ID}"
+GOOGLE_TAG_START = "<!-- Google Tag Manager -->"
+GOOGLE_TAG_END = "<!-- End Google Tag Manager -->"
+# The root 404 redirects to the tagged /404/ page. Preview pages are for review.
+GOOGLE_TAG_EXCLUDED = {"404.html", "services-preview/index.html", "treatments_2/index.html"}
+GOOGLE_TAG_MARK = re.compile(
+    r"""<!--\s*(?:End\s+)?Google Tag Manager\b"""
+    r"""|googletagmanager\.com/(?:gtag/js|gtm\.js|ns\.html)\b"""
+    r"""|\bgtag\s*\(\s*['"](?:js|config)['"]""",
+    re.IGNORECASE,
+)
 START = "<!-- Yandex.Metrika counter -->"
 END = "<!-- /Yandex.Metrika counter -->"
 FALLBACK = "metrika-404-fallback"
@@ -32,22 +44,23 @@ COUNTER_MARK = re.compile(
 )
 
 
-class BodyStart(HTMLParser):
-    def __init__(self):
+class OpeningTag(HTMLParser):
+    def __init__(self, name):
         super().__init__()
+        self.name = name
         self.position = None
 
     def handle_starttag(self, tag, attrs):
-        if tag == "body" and self.position is None:
+        if tag == self.name and self.position is None:
             self.position = (*self.getpos(), len(self.get_starttag_text()))
 
 
-def body_end(html):
-    parser = BodyStart()
+def opening_tag_end(html, name):
+    parser = OpeningTag(name)
     parser.feed(html)
     parser.close()
     if parser.position is None:
-        raise ValueError("missing opening <body> tag")
+        raise ValueError(f"missing opening <{name}> tag")
     line, column, tag_length = parser.position
     return html_offset(html, line, column) + tag_length
 
@@ -192,7 +205,7 @@ def published_html(root):
 
 
 def prepare_html(html, expected, check):
-    end = body_end(html)
+    end = opening_tag_end(html, "body")
     after_body = html[end:].lstrip()
     if after_body.startswith(expected):
         if COUNTER_MARK.search(html[:end]) or COUNTER_MARK.search(after_body[len(expected):]):
@@ -202,6 +215,32 @@ def prepare_html(html, expected, check):
         raise ValueError("misplaced, altered or duplicate Metrika code. Restore the generated block")
     if check:
         raise ValueError("missing Metrika code. Run python3 .github/pages/prepare.py")
+    rest = html[end:].lstrip("\r\n")
+    return f"{html[:end]}\n{expected}\n{rest}"
+
+
+def google_tag_block():
+    source = Path(__file__).with_name("google-tag.html.inc").read_text(encoding="utf-8").strip()
+    loader = f'<script async src="{GOOGLE_TAG_URL}"></script>'
+    if (
+        not source.startswith(GOOGLE_TAG_START) or not source.endswith(GOOGLE_TAG_END)
+        or source.count(loader) != 1 or len(GOOGLE_TAG_MARK.findall(source)) != 4
+    ):
+        raise ValueError(f"google-tag.html.inc must contain one Google tag for {GOOGLE_TAG_ID}")
+    return source
+
+
+def prepare_google_tag(html, expected, check):
+    end = opening_tag_end(html, "head")
+    after_head = html[end:].lstrip()
+    if after_head.startswith(expected):
+        if GOOGLE_TAG_MARK.search(html[:end]) or GOOGLE_TAG_MARK.search(after_head[len(expected):]):
+            raise ValueError("another Google tag found")
+        return html
+    if GOOGLE_TAG_MARK.search(html):
+        raise ValueError("misplaced, altered or duplicate Google tag. Restore the generated block")
+    if check:
+        raise ValueError("missing Google tag. Run python3 .github/pages/prepare.py")
     rest = html[end:].lstrip("\r\n")
     return f"{html[:end]}\n{expected}\n{rest}"
 
@@ -235,8 +274,9 @@ def main():
     root = args.root.resolve() if args.root else REPOSITORY
     if args.root and root == REPOSITORY:
         cli.error("--root must point to a separate Pages export")
-    check_metrika = args.check or args.root is not None
+    check_tags = args.check or args.root is not None
     standard, fallback = metrika_blocks()
+    google_tag = google_tag_block()
     filenames = list(published_html(root))
     if not filenames:
         cli.error(f"no HTML documents found in {root}")
@@ -244,11 +284,18 @@ def main():
     errors = []
     changes = []
     treatment_count = 0
+    google_tag_count = 0
     for path in filenames:
         name = path.relative_to(root).as_posix()
         html = path.read_bytes().decode("utf-8")
         try:
-            prepared = prepare_html(html, fallback if name == "404.html" else standard, check_metrika)
+            prepared = prepare_html(html, fallback if name == "404.html" else standard, check_tags)
+            if name in GOOGLE_TAG_EXCLUDED:
+                if GOOGLE_TAG_MARK.search(prepared):
+                    raise ValueError("unexpected Google tag on a preview page or 404 redirect")
+            else:
+                prepared = prepare_google_tag(prepared, google_tag, check_tags)
+                google_tag_count += 1
             if args.root:
                 prepared, is_treatment = prepare_breadcrumbs(prepared, name, args.check)
                 treatment_count += is_treatment
@@ -280,6 +327,7 @@ def main():
         update_manifests(root, names)
         print(f"Updated {len(changes)} HTML files and refreshed the manifests.")
     print(f"Checked {len(filenames)} HTML files for Metrika {METRIKA_ID}.")
+    print(f"Checked {google_tag_count} HTML files for Google tag {GOOGLE_TAG_ID}.")
     return 0
 
 
