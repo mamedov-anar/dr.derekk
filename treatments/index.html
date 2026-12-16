@@ -1,6 +1,30 @@
 <!DOCTYPE html>
 <html lang="ru" data-redirect-timezone="1" dir="ltr">
 <head>
+<!-- Google Tag Manager -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  for (const [field, address] of [
+    ['page_location', location.href],
+    ['page_referrer', document.referrer]
+  ]) {
+    // Drop query strings created by native contact form submissions.
+    if (/[?&](Name|Email|Phone(?:\+|%20)number|Subject|Message)=/.test(address)) {
+      const url = new URL(address);
+      gtag('set', field, url.origin + url.pathname);
+    }
+  }
+  gtag('js', new Date());
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TRZBFSW4"></script>
+<!-- End Google Tag Manager -->
 	<base href="../"><script src="site-config.js"></script><script src="assets/portable.js?v=39fc39ab7f3c"></script><meta charset="utf-8">
 	<meta name="viewport" content="width=device-width">
 	<title>Косметологические процедуры для лица и тела | Доктор Дерек</title>

@@ -3,14 +3,19 @@
   "repository": "https://github.com/mamedov-anar/dr.derekk",
   "files": [
     {
+      "path": ".github/pages/google-tag.html.inc",
+      "bytes": 780,
+      "sha256": "9cb526ae768e1e5060bc6931edd3c3d060d2ce88e3290a682bb26b537ebbf095"
+    },
+    {
       "path": ".github/pages/metrika.html.inc",
       "bytes": 1565,
       "sha256": "002e5e1d1c33da901971e1a762be34775a027d14debe17938a56def599deecaa"
     },
     {
       "path": ".github/pages/prepare.py",
-      "bytes": 11759,
-      "sha256": "72d6df5ac89d8a94edbce41fd177d729553a948cdee0f1e9db0d5d0c695d752c"
+      "bytes": 14047,
+      "sha256": "09eeeaeac4f91c7dd869f707b32623c5792e1175a8c9c61bbfc081f2af5655bc"
     },
     {
       "path": ".github/research/derek-chragyan-professional-biography.md",
@@ -39,13 +44,13 @@
     },
     {
       "path": "404/index.html",
-      "bytes": 67140,
-      "sha256": "40e61d0d3c22a01f2b61b9f3c0a6225952614844f6463423300361096673b99a"
+      "bytes": 67920,
+      "sha256": "87533c3f6c239bbd44de7c968f203c6d6d448789b9f1942b64b943e62b4975da"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 3819,
-      "sha256": "0d987399d5945e00c9aaba379b0a347bbf20b199a550265f3a7cf0bc36f6463d"
+      "bytes": 4223,
+      "sha256": "5a5a454fdb2e33fe97f6c6f013e0cdb88fab9678f1b06dc2d64fbc5a3e9858d1"
     },
     {
       "path": "PAGES.md",
@@ -54,13 +59,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 9453,
-      "sha256": "607001cb49854144a4639fcd65ef9934dfdfd4342cec52dc889bc9422bbeaa49"
+      "bytes": 10045,
+      "sha256": "76eeeb9c444c89bcf575844fa9ee8e73a11041122b985411abdd41c5d4c2229e"
     },
     {
       "path": "about/index.html",
-      "bytes": 211044,
-      "sha256": "3e3aff4614026e5d6fa0d5a1369bcf72c3db036d1e6f7d6d04527dcf89cabb3b"
+      "bytes": 211824,
+      "sha256": "dee98a4c92c544d12f975d922bd77360da0108c52b2bb84888076f43aa1f53fd"
     },
     {
       "path": "assets/brand/apple-touch-icon.png",
@@ -2174,8 +2179,8 @@
     },
     {
       "path": "contact/index.html",
-      "bytes": 124268,
-      "sha256": "c037247959c5f8b1c9b2f4f596f04f806b507e72f7176917c4e70d13405fe0d2"
+      "bytes": 125048,
+      "sha256": "01c37be1ad6d888adbd8bda3e4347a8f52d0553da543178452bd89c0fc16fab1"
     },
     {
       "path": "docs/QA-2026-10-25.md",
@@ -2189,13 +2194,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 364324,
-      "sha256": "72135213b67a1723cd8d1880b4b944ce91c760fb1cd6ea92b20432e0be98d7c2"
+      "bytes": 365104,
+      "sha256": "7631b37d3b2825fdb1cb2e90cb0b3d519d8414e3535d45dbb93e1e4c41a6a744"
     },
     {
       "path": "legal/privacy-policy/index.html",
-      "bytes": 88507,
-      "sha256": "32bb3718cc2e2d0a2d34f1eb7448c061fdfedb0650f1423d8cf950d55492bdbb"
+      "bytes": 89287,
+      "sha256": "f37b917dc17ae8578b1ad59b9bf58756889873d8d0b1aa09582602468956e4fe"
     },
     {
       "path": "pages.json",
@@ -2229,178 +2234,178 @@
     },
     {
       "path": "treatments/acne-laser-treatment/index.html",
-      "bytes": 169892,
-      "sha256": "de1755b81b96e19b72eca67b0de0e0c7085309ee9c87e382b0b0db1705c2db99"
+      "bytes": 170672,
+      "sha256": "9fc728d272592ae4fedd28308ea8b278b89dec60d8daf814bd513b24aa34d8ec"
     },
     {
       "path": "treatments/biorevitalization/index.html",
-      "bytes": 168864,
-      "sha256": "198bc4fee074f01a97d7787f73d66f5a13b6e406c111a5535f7f809fa865a72d"
+      "bytes": 169644,
+      "sha256": "ca778d945a559dab156a70870b357e3bca27c14af822698fc4f7cb504ba09d09"
     },
     {
       "path": "treatments/botox-full-face/index.html",
-      "bytes": 169876,
-      "sha256": "8fdc0dc3cce17ca29abfa919beac61cd3444c14c0a2bfe5b49ef64f179e9288a"
+      "bytes": 170656,
+      "sha256": "6962a77cb2a11fa228018f7e2a0b3ca58f77cba9e9caaf3d8f376d98cf65e511"
     },
     {
       "path": "treatments/brow-lift/index.html",
-      "bytes": 169101,
-      "sha256": "5648ef73cc6fece88c998f7327dc99cb8e2ea27a92068b048d7aa85f5c071851"
+      "bytes": 169881,
+      "sha256": "5c78b3f5d83c300838ad64910841aaf29822d528206d80462f3d98d031b961dc"
     },
     {
       "path": "treatments/cheek-filler/index.html",
-      "bytes": 169191,
-      "sha256": "b7ed0d04aa3aba2d82bd98a2f72cf237d0a79748800a0ed9d112cebf9309732f"
+      "bytes": 169971,
+      "sha256": "9640966f94e2dfb87adf4303aa135c15f3829a58e5bfdb5bb6e71ad0e5e3b111"
     },
     {
       "path": "treatments/chemical-peel/index.html",
-      "bytes": 169321,
-      "sha256": "2c9e92788f8d0614ece759bc4fef93b3bb2c73cad1d10dcc4c344ae477f31412"
+      "bytes": 170101,
+      "sha256": "35af71c7f23cd80284b22f935b3decb3b7cae8e292fd78ec3238640fd09e2bf3"
     },
     {
       "path": "treatments/chin-filler/index.html",
-      "bytes": 169278,
-      "sha256": "bd53fda5cb3cf5dc648b2e9bcc526a0a363897db64c215209d47b338e6f647fa"
+      "bytes": 170058,
+      "sha256": "a963eddfd725b1575bd8f8184cccedb1433b8dcfbcaa7d53cebce5215726d1f0"
     },
     {
       "path": "treatments/co2-laser-resurfacing/index.html",
-      "bytes": 169244,
-      "sha256": "ff9f29bf9d9db50fe54635f0f933792ce8667dc3c40c30093165e59911762e48"
+      "bytes": 170024,
+      "sha256": "f72df44b2bd34714ce23bfa4974e37112f08f5fa461f9c326aa8a4d9f116da9b"
     },
     {
       "path": "treatments/collagen-therapy/index.html",
-      "bytes": 168330,
-      "sha256": "ddc5dc26fce36a1828b1832ae024882640abd44861bdcd725ab8b8e334f09a75"
+      "bytes": 169110,
+      "sha256": "273224372af90bd53e08dbc2f4711e94636c0f84a72ee4cf296fa3a8dc81f8c1"
     },
     {
       "path": "treatments/crow-s-feet-treatment/index.html",
-      "bytes": 169763,
-      "sha256": "c8d39c6bc9ed40ab6b0834789801749732ccdd99618632d87a32ae1cd46658d8"
+      "bytes": 170543,
+      "sha256": "f529730f3045b66781ef7a62fd7b5d2236fc91027beb44619a1faacd777fad78"
     },
     {
       "path": "treatments/forehead-line-treatment/index.html",
-      "bytes": 169614,
-      "sha256": "996bf86e2d9fbc0ea08f3c7ae3ccd1cbd62c9dd69312f8a2eabfbf8853dc19a7"
+      "bytes": 170394,
+      "sha256": "93e20e0dc9e29c3329dbed6bf401419cfcf854a4595549831b73c181c5f1a3db"
     },
     {
       "path": "treatments/frown-line-treatment/index.html",
-      "bytes": 169866,
-      "sha256": "7248a4e742fddceddc8604828552313d0a6b9954643feac4deaea69e101b456a"
+      "bytes": 170646,
+      "sha256": "06e040f71bf6e4b6b93430381db0ca6ceedc356ba1be83692098796c51f926b7"
     },
     {
       "path": "treatments/hydrafacial/index.html",
-      "bytes": 169401,
-      "sha256": "f1ddba016adf130e97b67f62fae10f07a18a6450dae278089def30ee1eab1d3c"
+      "bytes": 170181,
+      "sha256": "96cb349c5dce42e0fbf4ebbb68d064a146cfec35ce1c44b17530f1364beb8d1e"
     },
     {
       "path": "treatments/index.html",
-      "bytes": 300311,
-      "sha256": "87c55a6c6fb799d240352d853bea70cb061d4f45930d66136c830ebf009b5296"
+      "bytes": 301091,
+      "sha256": "3198cbd4f0717e431274bde89f161ac34b96a1813316bba120f3b079d5e62984"
     },
     {
       "path": "treatments/jawline-filler/index.html",
-      "bytes": 169695,
-      "sha256": "72e6fa822c8f13165e3c074c1189f7437b577bda204b38363e4f97d7f6fe4f85"
+      "bytes": 170475,
+      "sha256": "69f401e033bf2d22298ba2dc6f747335bfde3b391a5392b0b6807f654d66ac55"
     },
     {
       "path": "treatments/jowl-contour-correction/index.html",
-      "bytes": 169341,
-      "sha256": "18c81fa7ffbf94f3887f29a95357ee675deaacf6d8752c03e8a60308dd0e86c1"
+      "bytes": 170121,
+      "sha256": "92f1aff0a2728fa951c3df9e7112cd9da25835ad227369a3793ebfc6d9e9e9bd"
     },
     {
       "path": "treatments/laser-skin-rejuvenation/index.html",
-      "bytes": 169864,
-      "sha256": "ec54f90414850183dd1d42ff282483c0f7065083b64f1a4a641f873af52dab10"
+      "bytes": 170644,
+      "sha256": "4549c9d4e8a2ffef5d220c3e5b0e5ae0a1d3b50791c81e741bb3aba967da5dc4"
     },
     {
       "path": "treatments/lip-filler/index.html",
-      "bytes": 169254,
-      "sha256": "5a6af0bab02c8b42c20b46c4b8bb56d5baeb4555911cdbe49654b5fc3a80aae4"
+      "bytes": 170034,
+      "sha256": "42390a62e616a0bb9c781d14026fbce34334a5f0a7efc6847a6dfa1176ba9033"
     },
     {
       "path": "treatments/lumecca-ipl/index.html",
-      "bytes": 169495,
-      "sha256": "b7b379c1f0958c24b4548977860a5b8009428dfca11ec34344b8c7c192a48882"
+      "bytes": 170275,
+      "sha256": "e75f2f1f9a237eb71b4033d41dd47b3ff5ef2f44dac3a0ac7e2a909ed41f0533"
     },
     {
       "path": "treatments/mesotherapy/index.html",
-      "bytes": 168573,
-      "sha256": "10ba14a9a85528cdc8011db3e57958486bffac79cabb5caa2a87d2ac622063d5"
+      "bytes": 169353,
+      "sha256": "8f4596f20346e3cba00ccf3602e191402d557cbce677d400476f66e0bf2ef35d"
     },
     {
       "path": "treatments/microneedling/index.html",
-      "bytes": 168957,
-      "sha256": "8bf5c5509d1ab95ad5dbe6f57c1269977ced2564cf0dd095a78aaecde2fade51"
+      "bytes": 169737,
+      "sha256": "472c99bdef3ee223a50bda2902cacb7b7d934fa8fd24cd43e432d32ad5cbedfc"
     },
     {
       "path": "treatments/morpheus8-rf-microneedling/index.html",
-      "bytes": 169433,
-      "sha256": "f374e72a75bdce16a4cd53f7d542825677ec63e08be0c87652b217c4e16e43b3"
+      "bytes": 170213,
+      "sha256": "b6eba0b8fe282c2fdbce8fca312d24af6725f44208f3c008a7e882071c87987b"
     },
     {
       "path": "treatments/oligio-rf-lifting/index.html",
-      "bytes": 169113,
-      "sha256": "2183617135885dfe84468f73dbfdcdb2121072c2f2a662998d13eec4139149a3"
+      "bytes": 169893,
+      "sha256": "59f74af3c12e001f6e09547c5985d059e5d37b7ddad2c596ab2542c1218f9f7d"
     },
     {
       "path": "treatments/pigmentation-removal/index.html",
-      "bytes": 170144,
-      "sha256": "cbc0125f140101c455a804f49c434d3895aa151ac47832abc6421a7583bbc138"
+      "bytes": 170924,
+      "sha256": "4c7879e39306c657ef847e1e8d7105f2c48746b19b1ef46dd52399fa23cad920"
     },
     {
       "path": "treatments/polylactic-acid-collagen-stimulation/index.html",
-      "bytes": 169760,
-      "sha256": "7b77483fd350452f3b8d3dcb022ed9f1c7458a049ab9bd641384cb0312c2e789"
+      "bytes": 170540,
+      "sha256": "c3fdcaa338f9aa65d9e9cd676f5450495ac7e428efe293b5822f419ece5f228c"
     },
     {
       "path": "treatments/prp-therapy/index.html",
-      "bytes": 169256,
-      "sha256": "53acb184c0743ffaed2e8ff9357e9f764c6f17f821a9496b3ac20b14ac70fa56"
+      "bytes": 170036,
+      "sha256": "9e7996ce9a5f5771eb10c31c988d6191168ad81d34b2485a96453d9b8b0392a5"
     },
     {
       "path": "treatments/radiesse-collagen-stimulation/index.html",
-      "bytes": 169242,
-      "sha256": "b808e6ac4af3f706c0547ae55fb6dc31d69226921ed3b40edc9f1894d6e484a7"
+      "bytes": 170022,
+      "sha256": "41b3e6d0b8bca0a1d9d17cd156d5f846321238742e84893974400584b045ef28"
     },
     {
       "path": "treatments/scar-subcision/index.html",
-      "bytes": 168977,
-      "sha256": "efa3fb8bf78c2596f67eca594fd4713eda9dd1cf7c53fe244a7796ce463ddb9f"
+      "bytes": 169757,
+      "sha256": "086d1501101b4cc6001acd45be28d4caae79673a3da1cdabe5427fdfec945712"
     },
     {
       "path": "treatments/temple-filler/index.html",
-      "bytes": 169012,
-      "sha256": "b582f45594531d2f961232eee53a60b175f4cb35fe81a5ebba2e5196190f310b"
+      "bytes": 169792,
+      "sha256": "8293ea2b95f07831a5a2d754d93e15475396d00bf59a47e11b45811c0861758c"
     },
     {
       "path": "treatments/thulium-laser-rejuvenation/index.html",
-      "bytes": 169582,
-      "sha256": "5c47f0e723add5f90809a4f329e3d8043ee93570ce3f303eb4f5e39d67db54af"
+      "bytes": 170362,
+      "sha256": "0856b642eb35dbde32ac22637b3765c3e39c13dc32a9f0e1f67aa5335ea31023"
     },
     {
       "path": "treatments/ulfit-body-contouring/index.html",
-      "bytes": 169712,
-      "sha256": "9da8cddcbd35da64e47f76eccd2c16486bb26f7ef460debdecaf9169644fbee1"
+      "bytes": 170492,
+      "sha256": "231d2be6d783559af53d6bc7fdd5bde4a25f31c476b92c584d824884b16bbd9c"
     },
     {
       "path": "treatments/ultraformer-smas-lifting/index.html",
-      "bytes": 168685,
-      "sha256": "fbce0217d7bf8bedda7cdd0c6cba0f64dd56deb1745da1ea0718db5ec0e64b82"
+      "bytes": 169465,
+      "sha256": "b987bda8f46272a61205e7b1c8c983db53bb0219e137ba8ff15fd9d7d0c6a0c8"
     },
     {
       "path": "treatments/upper-face-botulinum-therapy/index.html",
-      "bytes": 170089,
-      "sha256": "da64cc4f954f55cc66f4e67dd2a3dc113d1d8da38eb62b87dcfd2806587a5d6d"
+      "bytes": 170869,
+      "sha256": "71d009833ea5e8d8d59e3435562615fe396f34283e4229c484b81293a5f70d2c"
     },
     {
       "path": "treatments/venus-neck-lines-treatment/index.html",
-      "bytes": 169258,
-      "sha256": "c8d2ba1d15b840f08d0b734fba7901c0d9791f68ff944e48f76b09be2aa8d2e5"
+      "bytes": 170038,
+      "sha256": "0842907911e48b11d1aa90e5557ba13fc92bad397bd678dc01d1db5cc50cec94"
     },
     {
       "path": "treatments/volnewmer-rf-lifting/index.html",
-      "bytes": 169185,
-      "sha256": "89148a9f1ebdcfa8a8093a7f21b5f1f5336e3ae3d049952796f06ff3689869ff"
+      "bytes": 169965,
+      "sha256": "42d62156b09bff7df9b1425ad00a8c15d09dfedad924f2fd8397e8417ebf0acf"
     },
     {
       "path": "treatments_2/index.html",
